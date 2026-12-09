@@ -61,10 +61,10 @@ The workbench includes a standalone **Live Gemini Demo** powered by the official
 
 ## Scientific Boundaries & Limitations
 
-1. **Level-2 Recombination vs. Level-3 Novel Discovery:** GENESIS reliably recombines learned abstractions (`Test A: 66.7%`) and generalizes across surface realizations (`Test B: 93.8%`), but achieves **`0.0%` on entirely unfamiliar structural motifs (`Test C`)**.
-2. **Library Capacity Controls:** In `E1-R10`, the Frequency Library contained 10 validated macros while negative controls contained 0–4 macros; capacity-matched 10-macro controls remain future work.
-3. **Canonical Probe Coverage:** Behavioral equivalence was verified against a deterministic canonical probe seed rather than independent multi-bank adversarial challenge suites.
-4. **Predefined Primitive Basis:** All scalar and exploratory vectorial (`2D–4D`) tasks operate within predefined primitive operator sets inside a local sandbox.
+1. **Latent Motif Recovery vs. Open-Ended Grammar Generalization:** In `E1-R10`, held-out recombination tasks (`Test A`) are composed from the same 10 underlying helper primitives (`sqSum`, `absDiff`, `prodPlus`, etc.) used in training tasks, and the `Frequency Library` recovers 10 validated macros. Accordingly, `E1-R10` demonstrates **latent motif recovery and compositional recombination** (`Test A: 66.7%`) plus surface/variable invariance (`Test B: 93.8%`), rather than induction over an unrelated target grammar. Entirely unfamiliar structural motifs (`Test C`) remain at a `0.0%` floor across all architectures.
+2. **Single-Seed Execution & Clustered Task Dependence:** Confirmatory metrics in `E1-R10` are evaluated on a single deterministic seed (`seeds[0]`), and the 56 held-out structures share the 10 generator motifs rather than forming independent i.i.d. draws. The reported exact McNemar $p$-value ($1.49 \times 10^{-8}$) is therefore conditional on task-level outcomes within that deterministic run rather than a cross-seed cluster-bootstrapped estimate.
+3. **Fixed Baseline Search Budget & Capacity Controls:** Flat enumeration was evaluated at a fixed budget (900 candidates, max tree depth 3 against depth 4–7 targets) without plotting crossover curves at $10^4\text{--}10^6$ evaluations. Additionally, the Frequency Library contained 10 validated macros whereas negative controls contained 0–4 macros; capacity-matched 10-macro random/oracle controls remain future work.
+4. **Sandbox Scope & Metadata Alignment:** All scalar and exploratory vectorial (`2D–4D`) tasks execute inside a local deterministic sandbox over predefined primitive operators. Exploratory UI views outside the `E1–E1-R10` engine and `Live Gemini Demo` represent sandbox visualizations rather than open-ended autonomous world modeling or AGI.
 
 ---
 
