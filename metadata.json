@@ -1,8 +1,4 @@
 {
-  "name": "PROJECT GENESIS — Unified Cognitive Intelligence Research Platform",
-  "description": "Engineering the scientific foundations of general intelligence. An interactive AGI research platform integrating complementary memory, causal world models, active exploration, reproducible experiments, and independent safety controls.",
-  "requestFramePermissions": [],
-  "majorCapabilities": [
-    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
-  ]
+  "name": "PROJECT GENESIS v3.0",
+  "description": "Deterministic TypeScript cognitive-architecture workbench for persistent E-S-P memory, outlier-resilient induction, experience-driven program abstraction (E1–E1-R10), and live Gemini API A/B evaluation."
 }
