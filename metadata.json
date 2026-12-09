@@ -1,0 +1,8 @@
+{
+  "name": "PROJECT GENESIS — Unified Cognitive Intelligence Research Platform",
+  "description": "Engineering the scientific foundations of general intelligence. An interactive AGI research platform integrating complementary memory, causal world models, active exploration, reproducible experiments, and independent safety controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

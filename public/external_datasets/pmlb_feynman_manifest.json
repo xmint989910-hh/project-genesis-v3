@@ -1,0 +1,2654 @@
+{
+  "source": "EpistasisLab/pmlb (MIT License) \u2014 SRBench Feynman Standard Equations",
+  "url": "https://github.com/EpistasisLab/pmlb/tree/master/datasets",
+  "standardFeynmanCount": 99,
+  "strogatzMetadataCount": 14,
+  "note": "Official PMLB hosts 99 standard feynman_{I,II,III}_* equations (100th in AI Feynman paper is omitted or split in PMLB) plus 20 feynman_test_* and 14 strogatz_* ODE datasets.",
+  "equations": [
+    {
+      "id": "feynman_III_10_19",
+      "sha16": "5627cec7d1bf1a38",
+      "target": "E_n",
+      "formula": "mom*sqrt(Bx**2+By**2+Bz**2)",
+      "vars": [
+        {
+          "name": "mom",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "Bx",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "By",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "Bz",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_III_12_43",
+      "sha16": "8e985aa601266f2f",
+      "target": "L",
+      "formula": "n*(h/(2*pi))",
+      "vars": [
+        {
+          "name": "n",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "h",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_III_13_18",
+      "sha16": "5d73189f7dca8246",
+      "target": "v",
+      "formula": "2*E_n*d**2*k/(h/(2*pi))",
+      "vars": [
+        {
+          "name": "E_n",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "d",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "k",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "h",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_III_14_14",
+      "sha16": "5d642534f8730e2e",
+      "target": "I",
+      "formula": "I_0*(exp(q*Volt/(kb*T))-1)",
+      "vars": [
+        {
+          "name": "I_0",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "q",
+          "min": 1.0,
+          "max": 2.0
+        },
+        {
+          "name": "Volt",
+          "min": 1.0,
+          "max": 2.0
+        },
+        {
+          "name": "kb",
+          "min": 1.0,
+          "max": 2.0
+        },
+        {
+          "name": "T",
+          "min": 1.0,
+          "max": 2.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_III_15_12",
+      "sha16": "9e0ff20197148bce",
+      "target": "E_n",
+      "formula": "2*U*(1-cos(k*d))",
+      "vars": [
+        {
+          "name": "U",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "k",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "d",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_III_15_14",
+      "sha16": "83b0f82e62f73f2e",
+      "target": "m",
+      "formula": "(h/(2*pi))**2/(2*E_n*d**2)",
+      "vars": [
+        {
+          "name": "h",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "E_n",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "d",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_III_15_27",
+      "sha16": "12d6f6b7d5b46830",
+      "target": "k",
+      "formula": "2*pi*alpha/(n*d)",
+      "vars": [
+        {
+          "name": "alpha",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "n",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "d",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_III_17_37",
+      "sha16": "8234cf08459dbfd7",
+      "target": "f",
+      "formula": "beta*(1+alpha*cos(theta))",
+      "vars": [
+        {
+          "name": "beta",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "alpha",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "theta",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_III_19_51",
+      "sha16": "3c9181bfd0a0ce3d",
+      "target": "E_n",
+      "formula": "-m*q**4/(2*(4*pi*epsilon)**2*(h/(2*pi))**2)*(1/n**2)",
+      "vars": [
+        {
+          "name": "m",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "q",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "h",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "n",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "epsilon",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_III_21_20",
+      "sha16": "ccf0ecfdfd34b4ff",
+      "target": "j",
+      "formula": "-rho_c_0*q*A_vec/m",
+      "vars": [
+        {
+          "name": "rho_c_0",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "q",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "A_vec",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "m",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_III_4_32",
+      "sha16": "44a3f433c9e2c191",
+      "target": "n",
+      "formula": "1/(exp((h/(2*pi))*omega/(kb*T))-1)",
+      "vars": [
+        {
+          "name": "h",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "omega",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "kb",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "T",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_III_4_33",
+      "sha16": "cce774eb1feff168",
+      "target": "E_n",
+      "formula": "(h/(2*pi))*omega/(exp((h/(2*pi))*omega/(kb*T))-1)",
+      "vars": [
+        {
+          "name": "h",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "omega",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "kb",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "T",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_III_7_38",
+      "sha16": "1c2564a8ef9b80e2",
+      "target": "omega",
+      "formula": "2*mom*B/(h/(2*pi))",
+      "vars": [
+        {
+          "name": "mom",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "B",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "h",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_III_8_54",
+      "sha16": "b6c122d8ef80c30e",
+      "target": "prob",
+      "formula": "sin(E_n*t/(h/(2*pi)))**2",
+      "vars": [
+        {
+          "name": "E_n",
+          "min": 1.0,
+          "max": 2.0
+        },
+        {
+          "name": "t",
+          "min": 1.0,
+          "max": 2.0
+        },
+        {
+          "name": "h",
+          "min": 1.0,
+          "max": 4.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_III_9_52",
+      "sha16": "277eb652adaeb137",
+      "target": "prob",
+      "formula": "(p_d*Ef*t/(h/(2*pi)))*sin((omega-omega_0)*t/2)**2/((omega-omega_0)*t/2)**2",
+      "vars": [
+        {
+          "name": "p_d",
+          "min": 1.0,
+          "max": 3.0
+        },
+        {
+          "name": "Ef",
+          "min": 1.0,
+          "max": 3.0
+        },
+        {
+          "name": "t",
+          "min": 1.0,
+          "max": 3.0
+        },
+        {
+          "name": "h",
+          "min": 1.0,
+          "max": 3.0
+        },
+        {
+          "name": "omega",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "omega_0",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_II_10_9",
+      "sha16": "37d86df346621410",
+      "target": "Ef",
+      "formula": "sigma_den/epsilon*1/(1+chi)",
+      "vars": [
+        {
+          "name": "sigma_den",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "epsilon",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "chi",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_II_11_20",
+      "sha16": "d3736b645b66c451",
+      "target": "Pol",
+      "formula": "n_rho*p_d**2*Ef/(3*kb*T)",
+      "vars": [
+        {
+          "name": "n_rho",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "p_d",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "Ef",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "kb",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "T",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_II_11_27",
+      "sha16": "dacf1097c8ad0f34",
+      "target": "Pol",
+      "formula": "n*alpha/(1-(n*alpha/3))*epsilon*Ef",
+      "vars": [
+        {
+          "name": "n",
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "alpha",
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "epsilon",
+          "min": 1.0,
+          "max": 2.0
+        },
+        {
+          "name": "Ef",
+          "min": 1.0,
+          "max": 2.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_II_11_28",
+      "sha16": "b0f66203440bf9f4",
+      "target": "theta",
+      "formula": "1+n*alpha/(1-(n*alpha/3))",
+      "vars": [
+        {
+          "name": "n",
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "alpha",
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_II_11_3",
+      "sha16": "942967d4983da5b7",
+      "target": "x",
+      "formula": "q*Ef/(m*(omega_0**2-omega**2))",
+      "vars": [
+        {
+          "name": "q",
+          "min": 1.0,
+          "max": 3.0
+        },
+        {
+          "name": "Ef",
+          "min": 1.0,
+          "max": 3.0
+        },
+        {
+          "name": "m",
+          "min": 1.0,
+          "max": 3.0
+        },
+        {
+          "name": "omega_0",
+          "min": 3.0,
+          "max": 5.0
+        },
+        {
+          "name": "omega",
+          "min": 1.0,
+          "max": 2.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_II_13_17",
+      "sha16": "15fbb3925a025393",
+      "target": "B",
+      "formula": "1/(4*pi*epsilon*c**2)*2*I/r",
+      "vars": [
+        {
+          "name": "epsilon",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "c",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "I",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "r",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_II_13_23",
+      "sha16": "c1dcc5058cadd5b2",
+      "target": "rho_c",
+      "formula": "rho_c_0/sqrt(1-v**2/c**2)",
+      "vars": [
+        {
+          "name": "rho_c_0",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "v",
+          "min": 1.0,
+          "max": 2.0
+        },
+        {
+          "name": "c",
+          "min": 3.0,
+          "max": 10.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_II_13_34",
+      "sha16": "01855695d8beab58",
+      "target": "j",
+      "formula": "rho_c_0*v/sqrt(1-v**2/c**2)",
+      "vars": [
+        {
+          "name": "rho_c_0",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "v",
+          "min": 1.0,
+          "max": 2.0
+        },
+        {
+          "name": "c",
+          "min": 3.0,
+          "max": 10.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_II_15_4",
+      "sha16": "e4a7c0ec0ffbc8f5",
+      "target": "E_n",
+      "formula": "-mom*B*cos(theta)",
+      "vars": [
+        {
+          "name": "mom",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "B",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "theta",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_II_15_5",
+      "sha16": "99d6fd139ab0e142",
+      "target": "E_n",
+      "formula": "-p_d*Ef*cos(theta)",
+      "vars": [
+        {
+          "name": "p_d",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "Ef",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "theta",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_II_21_32",
+      "sha16": "ddbdaab009b45a0a",
+      "target": "Volt",
+      "formula": "q/(4*pi*epsilon*r*(1-v/c))",
+      "vars": [
+        {
+          "name": "q",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "epsilon",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "r",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "v",
+          "min": 1.0,
+          "max": 2.0
+        },
+        {
+          "name": "c",
+          "min": 3.0,
+          "max": 10.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_II_24_17",
+      "sha16": "a83a8341c0bf3e5c",
+      "target": "k",
+      "formula": "sqrt(omega**2/c**2-pi**2/d**2)",
+      "vars": [
+        {
+          "name": "omega",
+          "min": 4.0,
+          "max": 6.0
+        },
+        {
+          "name": "c",
+          "min": 1.0,
+          "max": 2.0
+        },
+        {
+          "name": "d",
+          "min": 2.0,
+          "max": 4.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_II_27_16",
+      "sha16": "6c8ba0164eea0554",
+      "target": "flux",
+      "formula": "epsilon*c*Ef**2",
+      "vars": [
+        {
+          "name": "epsilon",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "c",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "Ef",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_II_27_18",
+      "sha16": "321cfba5bc8bc35d",
+      "target": "E_den",
+      "formula": "epsilon*Ef**2",
+      "vars": [
+        {
+          "name": "epsilon",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "Ef",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_II_2_42",
+      "sha16": "9102507a660ac47e",
+      "target": "Pwr",
+      "formula": "kappa*(T2-T1)*A/d",
+      "vars": [
+        {
+          "name": "kappa",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "T1",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "T2",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "A",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "d",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_II_34_11",
+      "sha16": "baa1744e68cfa5ce",
+      "target": "omega",
+      "formula": "g_*q*B/(2*m)",
+      "vars": [
+        {
+          "name": "g_",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "q",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "B",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "m",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_II_34_2",
+      "sha16": "440d8cfd5b795b77",
+      "target": "mom",
+      "formula": "q*v*r/2",
+      "vars": [
+        {
+          "name": "q",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "v",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "r",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_II_34_29a",
+      "sha16": "22d410f4e379675d",
+      "target": "mom",
+      "formula": "q*h/(4*pi*m)",
+      "vars": [
+        {
+          "name": "q",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "h",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "m",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_II_34_29b",
+      "sha16": "6ba3aa0c2eaa95ec",
+      "target": "E_n",
+      "formula": "g_*mom*B*Jz/(h/(2*pi))",
+      "vars": [
+        {
+          "name": "g_",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "h",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "Jz",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "mom",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "B",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_II_34_2a",
+      "sha16": "3fe20ad435e83a6d",
+      "target": "I",
+      "formula": "q*v/(2*pi*r)",
+      "vars": [
+        {
+          "name": "q",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "v",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "r",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_II_35_18",
+      "sha16": "d5d443243d81bab2",
+      "target": "n",
+      "formula": "n_0/(exp(mom*B/(kb*T))+exp(-mom*B/(kb*T)))",
+      "vars": [
+        {
+          "name": "n_0",
+          "min": 1.0,
+          "max": 3.0
+        },
+        {
+          "name": "kb",
+          "min": 1.0,
+          "max": 3.0
+        },
+        {
+          "name": "T",
+          "min": 1.0,
+          "max": 3.0
+        },
+        {
+          "name": "mom",
+          "min": 1.0,
+          "max": 3.0
+        },
+        {
+          "name": "B",
+          "min": 1.0,
+          "max": 3.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_II_35_21",
+      "sha16": "e94ded3f0b75cea9",
+      "target": "M",
+      "formula": "n_rho*mom*tanh(mom*B/(kb*T))",
+      "vars": [
+        {
+          "name": "n_rho",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "mom",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "B",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "kb",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "T",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_II_36_38",
+      "sha16": "faf81cabe72d02aa",
+      "target": "f",
+      "formula": "mom*H/(kb*T)+(mom*alpha)/(epsilon*c**2*kb*T)*M",
+      "vars": [
+        {
+          "name": "mom",
+          "min": 1.0,
+          "max": 3.0
+        },
+        {
+          "name": "H",
+          "min": 1.0,
+          "max": 3.0
+        },
+        {
+          "name": "kb",
+          "min": 1.0,
+          "max": 3.0
+        },
+        {
+          "name": "T",
+          "min": 1.0,
+          "max": 3.0
+        },
+        {
+          "name": "alpha",
+          "min": 1.0,
+          "max": 3.0
+        },
+        {
+          "name": "epsilon",
+          "min": 1.0,
+          "max": 3.0
+        },
+        {
+          "name": "c",
+          "min": 1.0,
+          "max": 3.0
+        },
+        {
+          "name": "M",
+          "min": 1.0,
+          "max": 3.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_II_37_1",
+      "sha16": "bd0c659d6a83dc93",
+      "target": "E_n",
+      "formula": "mom*(1+chi)*B",
+      "vars": [
+        {
+          "name": "mom",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "B",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "chi",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_II_38_14",
+      "sha16": "6cc7667548ded936",
+      "target": "mu_S",
+      "formula": "Y/(2*(1+sigma))",
+      "vars": [
+        {
+          "name": "Y",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "sigma",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_II_38_3",
+      "sha16": "72027bf284541062",
+      "target": "F",
+      "formula": "Y*A*x/d",
+      "vars": [
+        {
+          "name": "Y",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "A",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "d",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "x",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_II_3_24",
+      "sha16": "9f4854f121b8aa0f",
+      "target": "flux",
+      "formula": "Pwr/(4*pi*r**2)",
+      "vars": [
+        {
+          "name": "Pwr",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "r",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_II_4_23",
+      "sha16": "cccb23c88fc73153",
+      "target": "Volt",
+      "formula": "q/(4*pi*epsilon*r)",
+      "vars": [
+        {
+          "name": "q",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "epsilon",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "r",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_II_6_11",
+      "sha16": "9d099ff8a88e9af7",
+      "target": "Volt",
+      "formula": "1/(4*pi*epsilon)*p_d*cos(theta)/r**2",
+      "vars": [
+        {
+          "name": "epsilon",
+          "min": 1.0,
+          "max": 3.0
+        },
+        {
+          "name": "p_d",
+          "min": 1.0,
+          "max": 3.0
+        },
+        {
+          "name": "theta",
+          "min": 1.0,
+          "max": 3.0
+        },
+        {
+          "name": "r",
+          "min": 1.0,
+          "max": 3.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_II_6_15a",
+      "sha16": "7dc151703256500a",
+      "target": "Ef",
+      "formula": "p_d/(4*pi*epsilon)*3*z/r**5*sqrt(x**2+y**2)",
+      "vars": [
+        {
+          "name": "epsilon",
+          "min": 1.0,
+          "max": 3.0
+        },
+        {
+          "name": "p_d",
+          "min": 1.0,
+          "max": 3.0
+        },
+        {
+          "name": "r",
+          "min": 1.0,
+          "max": 3.0
+        },
+        {
+          "name": "x",
+          "min": 1.0,
+          "max": 3.0
+        },
+        {
+          "name": "y",
+          "min": 1.0,
+          "max": 3.0
+        },
+        {
+          "name": "z",
+          "min": 1.0,
+          "max": 3.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_II_6_15b",
+      "sha16": "bdafa85f8053dd66",
+      "target": "Ef",
+      "formula": "p_d/(4*pi*epsilon)*3*cos(theta)*sin(theta)/r**3",
+      "vars": [
+        {
+          "name": "epsilon",
+          "min": 1.0,
+          "max": 3.0
+        },
+        {
+          "name": "p_d",
+          "min": 1.0,
+          "max": 3.0
+        },
+        {
+          "name": "theta",
+          "min": 1.0,
+          "max": 3.0
+        },
+        {
+          "name": "r",
+          "min": 1.0,
+          "max": 3.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_II_8_31",
+      "sha16": "c2c4b98fd002d75e",
+      "target": "E_den",
+      "formula": "epsilon*Ef**2/2",
+      "vars": [
+        {
+          "name": "epsilon",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "Ef",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_II_8_7",
+      "sha16": "286a125b38757c84",
+      "target": "E_n",
+      "formula": "3/5*q**2/(4*pi*epsilon*d)",
+      "vars": [
+        {
+          "name": "q",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "epsilon",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "d",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_10_7",
+      "sha16": "5fe78c195e089893",
+      "target": "m",
+      "formula": "m_0/sqrt(1-v**2/c**2)",
+      "vars": [
+        {
+          "name": "m_0",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "v",
+          "min": 1.0,
+          "max": 2.0
+        },
+        {
+          "name": "c",
+          "min": 3.0,
+          "max": 10.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_11_19",
+      "sha16": "65a83dedde43688f",
+      "target": "A",
+      "formula": "x1*y1+x2*y2+x3*y3",
+      "vars": [
+        {
+          "name": "x1",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "x2",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "x3",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "y1",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "y2",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "y3",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_12_1",
+      "sha16": "eb9455adc92086e9",
+      "target": "F",
+      "formula": "mu*Nn",
+      "vars": [
+        {
+          "name": "mu",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "Nn",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_12_11",
+      "sha16": "93773a54cbdb51e4",
+      "target": "F",
+      "formula": "q*(Ef+B*v*sin(theta))",
+      "vars": [
+        {
+          "name": "q",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "Ef",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "B",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "v",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "theta",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_12_2",
+      "sha16": "a75f121e60ca257e",
+      "target": "F",
+      "formula": "q1*q2*r/(4*pi*epsilon*r**3)",
+      "vars": [
+        {
+          "name": "q1",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "q2",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "epsilon",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "r",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_12_4",
+      "sha16": "2bf39f17080fbc91",
+      "target": "Ef",
+      "formula": "q1*r/(4*pi*epsilon*r**3)",
+      "vars": [
+        {
+          "name": "q1",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "epsilon",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "r",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_12_5",
+      "sha16": "2f38b939ccde382e",
+      "target": "F",
+      "formula": "q2*Ef",
+      "vars": [
+        {
+          "name": "q2",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "Ef",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_13_12",
+      "sha16": "22943c2d5865d566",
+      "target": "U",
+      "formula": "G*m1*m2*(1/r2-1/r1)",
+      "vars": [
+        {
+          "name": "m1",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "m2",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "r1",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "r2",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "G",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_13_4",
+      "sha16": "6f413e0f19092f3d",
+      "target": "K",
+      "formula": "1/2*m*(v**2+u**2+w**2)",
+      "vars": [
+        {
+          "name": "m",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "v",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "u",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "w",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_14_3",
+      "sha16": "917bcc2d6e86c3dd",
+      "target": "U",
+      "formula": "m*g*z",
+      "vars": [
+        {
+          "name": "m",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "g",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "z",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_14_4",
+      "sha16": "cf243716a2679855",
+      "target": "U",
+      "formula": "1/2*k_spring*x**2",
+      "vars": [
+        {
+          "name": "k_spring",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "x",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_15_10",
+      "sha16": "7b7839a84ac68296",
+      "target": "p",
+      "formula": "m_0*v/sqrt(1-v**2/c**2)",
+      "vars": [
+        {
+          "name": "m_0",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "v",
+          "min": 1.0,
+          "max": 2.0
+        },
+        {
+          "name": "c",
+          "min": 3.0,
+          "max": 10.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_15_3t",
+      "sha16": "8f1f02dcf38c4522",
+      "target": "t1",
+      "formula": "(t-u*x/c**2)/sqrt(1-u**2/c**2)",
+      "vars": [
+        {
+          "name": "x",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "c",
+          "min": 3.0,
+          "max": 10.0
+        },
+        {
+          "name": "u",
+          "min": 1.0,
+          "max": 2.0
+        },
+        {
+          "name": "t",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_15_3x",
+      "sha16": "25f845b3d5b0b115",
+      "target": "x1",
+      "formula": "(x-u*t)/sqrt(1-u**2/c**2)",
+      "vars": [
+        {
+          "name": "x",
+          "min": 5.0,
+          "max": 10.0
+        },
+        {
+          "name": "u",
+          "min": 1.0,
+          "max": 2.0
+        },
+        {
+          "name": "c",
+          "min": 3.0,
+          "max": 20.0
+        },
+        {
+          "name": "t",
+          "min": 1.0,
+          "max": 2.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_16_6",
+      "sha16": "a378c2899850fa77",
+      "target": "v1",
+      "formula": "(u+v)/(1+u*v/c**2)",
+      "vars": [
+        {
+          "name": "c",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "v",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "u",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_18_12",
+      "sha16": "db02be2e61b871ca",
+      "target": "tau",
+      "formula": "r*F*sin(theta)",
+      "vars": [
+        {
+          "name": "r",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "F",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "theta",
+          "min": 0.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_18_14",
+      "sha16": "cad2b042355088c3",
+      "target": "L",
+      "formula": "m*r*v*sin(theta)",
+      "vars": [
+        {
+          "name": "m",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "r",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "v",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "theta",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_18_4",
+      "sha16": "20ab926205adf73c",
+      "target": "r",
+      "formula": "(m1*r1+m2*r2)/(m1+m2)",
+      "vars": [
+        {
+          "name": "m1",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "m2",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "r1",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "r2",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_24_6",
+      "sha16": "ca17b578752539df",
+      "target": "E_n",
+      "formula": "1/2*m*(omega**2+omega_0**2)*1/2*x**2",
+      "vars": [
+        {
+          "name": "m",
+          "min": 1.0,
+          "max": 3.0
+        },
+        {
+          "name": "omega",
+          "min": 1.0,
+          "max": 3.0
+        },
+        {
+          "name": "omega_0",
+          "min": 1.0,
+          "max": 3.0
+        },
+        {
+          "name": "x",
+          "min": 1.0,
+          "max": 3.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_25_13",
+      "sha16": "4034d0bd0b84a3ea",
+      "target": "Volt",
+      "formula": "q/C",
+      "vars": [
+        {
+          "name": "q",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "C",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_26_2",
+      "sha16": "81dbae1bfc52c65b",
+      "target": "theta1",
+      "formula": "arcsin(n*sin(theta2))",
+      "vars": [
+        {
+          "name": "n",
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "theta2",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_27_6",
+      "sha16": "737eb995a70d45c1",
+      "target": "foc",
+      "formula": "1/(1/d1+n/d2)",
+      "vars": [
+        {
+          "name": "d1",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "d2",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "n",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_29_16",
+      "sha16": "772fe385e2ec548e",
+      "target": "x",
+      "formula": "sqrt(x1**2+x2**2-2*x1*x2*cos(theta1-theta2))",
+      "vars": [
+        {
+          "name": "x1",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "x2",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "theta1",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "theta2",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_29_4",
+      "sha16": "0090ab381a22c363",
+      "target": "k",
+      "formula": "omega/c",
+      "vars": [
+        {
+          "name": "omega",
+          "min": 1.0,
+          "max": 10.0
+        },
+        {
+          "name": "c",
+          "min": 1.0,
+          "max": 10.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_30_3",
+      "sha16": "cbf17da2067fbe99",
+      "target": "Int",
+      "formula": "Int_0*sin(n*theta/2)**2/sin(theta/2)**2",
+      "vars": [
+        {
+          "name": "Int_0",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "theta",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "n",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_30_5",
+      "sha16": "f41c584a1ac31832",
+      "target": "theta",
+      "formula": "arcsin(lambd/(n*d))",
+      "vars": [
+        {
+          "name": "lambd",
+          "min": 1.0,
+          "max": 2.0
+        },
+        {
+          "name": "d",
+          "min": 2.0,
+          "max": 5.0
+        },
+        {
+          "name": "n",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_32_17",
+      "sha16": "c476307c9d689b10",
+      "target": "Pwr",
+      "formula": "(1/2*epsilon*c*Ef**2)*(8*pi*r**2/3)*(omega**4/(omega**2-omega_0**2)**2)",
+      "vars": [
+        {
+          "name": "epsilon",
+          "min": 1.0,
+          "max": 2.0
+        },
+        {
+          "name": "c",
+          "min": 1.0,
+          "max": 2.0
+        },
+        {
+          "name": "Ef",
+          "min": 1.0,
+          "max": 2.0
+        },
+        {
+          "name": "r",
+          "min": 1.0,
+          "max": 2.0
+        },
+        {
+          "name": "omega",
+          "min": 1.0,
+          "max": 2.0
+        },
+        {
+          "name": "omega_0",
+          "min": 3.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_32_5",
+      "sha16": "6efb3386c536c9c5",
+      "target": "Pwr",
+      "formula": "q**2*a**2/(6*pi*epsilon*c**3)",
+      "vars": [
+        {
+          "name": "q",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "a",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "epsilon",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "c",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_34_1",
+      "sha16": "1e4eb3b4964f3fc4",
+      "target": "omega",
+      "formula": "omega_0/(1-v/c)",
+      "vars": [
+        {
+          "name": "c",
+          "min": 3.0,
+          "max": 10.0
+        },
+        {
+          "name": "v",
+          "min": 1.0,
+          "max": 2.0
+        },
+        {
+          "name": "omega_0",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_34_14",
+      "sha16": "b0c6cc13df68ac33",
+      "target": "omega",
+      "formula": "(1+v/c)/sqrt(1-v**2/c**2)*omega_0",
+      "vars": [
+        {
+          "name": "c",
+          "min": 3.0,
+          "max": 10.0
+        },
+        {
+          "name": "v",
+          "min": 1.0,
+          "max": 2.0
+        },
+        {
+          "name": "omega_0",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_34_27",
+      "sha16": "2fb642d5d3312cd9",
+      "target": "E_n",
+      "formula": "(h/(2*pi))*omega",
+      "vars": [
+        {
+          "name": "omega",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "h",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_34_8",
+      "sha16": "993e818c1c7f4e8e",
+      "target": "omega",
+      "formula": "q*v*B/p",
+      "vars": [
+        {
+          "name": "q",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "v",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "B",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "p",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_37_4",
+      "sha16": "d801777ead76924c",
+      "target": "Int",
+      "formula": "I1+I2+2*sqrt(I1*I2)*cos(delta)",
+      "vars": [
+        {
+          "name": "I1",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "I2",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "delta",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_38_12",
+      "sha16": "b7abeb62a9ef0294",
+      "target": "r",
+      "formula": "4*pi*epsilon*(h/(2*pi))**2/(m*q**2)",
+      "vars": [
+        {
+          "name": "m",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "q",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "h",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "epsilon",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_39_1",
+      "sha16": "3bbd0742b7783eb7",
+      "target": "E_n",
+      "formula": "3/2*pr*V",
+      "vars": [
+        {
+          "name": "pr",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "V",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_39_11",
+      "sha16": "94c1994e9b6a8032",
+      "target": "E_n",
+      "formula": "1/(gamma-1)*pr*V",
+      "vars": [
+        {
+          "name": "gamma",
+          "min": 2.0,
+          "max": 5.0
+        },
+        {
+          "name": "pr",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "V",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_39_22",
+      "sha16": "c182c6b878687569",
+      "target": "pr",
+      "formula": "n*kb*T/V",
+      "vars": [
+        {
+          "name": "n",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "T",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "V",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "kb",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_40_1",
+      "sha16": "f04214ac3b9ffce6",
+      "target": "n",
+      "formula": "n_0*exp(-m*g*x/(kb*T))",
+      "vars": [
+        {
+          "name": "n_0",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "m",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "x",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "T",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "g",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "kb",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_41_16",
+      "sha16": "04efcd26b9912039",
+      "target": "L_rad",
+      "formula": "h/(2*pi)*omega**3/(pi**2*c**2*(exp((h/(2*pi))*omega/(kb*T))-1))",
+      "vars": [
+        {
+          "name": "omega",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "T",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "h",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "kb",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "c",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_43_16",
+      "sha16": "d7fc85f9db5a184f",
+      "target": "v",
+      "formula": "mu_drift*q*Volt/d",
+      "vars": [
+        {
+          "name": "mu_drift",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "q",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "Volt",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "d",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_43_31",
+      "sha16": "f88018130a9fb166",
+      "target": "D",
+      "formula": "mob*kb*T",
+      "vars": [
+        {
+          "name": "mob",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "T",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "kb",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_43_43",
+      "sha16": "949823bb3aa92688",
+      "target": "kappa",
+      "formula": "1/(gamma-1)*kb*v/A",
+      "vars": [
+        {
+          "name": "gamma",
+          "min": 2.0,
+          "max": 5.0
+        },
+        {
+          "name": "kb",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "A",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "v",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_44_4",
+      "sha16": "ffe37d87527978d1",
+      "target": "E_n",
+      "formula": "n*kb*T*ln(V2/V1)",
+      "vars": [
+        {
+          "name": "n",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "kb",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "T",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "V1",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "V2",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_47_23",
+      "sha16": "e41997add6122868",
+      "target": "c",
+      "formula": "sqrt(gamma*pr/rho)",
+      "vars": [
+        {
+          "name": "gamma",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "pr",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "rho",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_48_2",
+      "sha16": "9f862139ac977d47",
+      "target": "E_n",
+      "formula": "m*c**2/sqrt(1-v**2/c**2)",
+      "vars": [
+        {
+          "name": "m",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "v",
+          "min": 1.0,
+          "max": 2.0
+        },
+        {
+          "name": "c",
+          "min": 3.0,
+          "max": 10.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_50_26",
+      "sha16": "2353af058a0dbce7",
+      "target": "x",
+      "formula": "x1*(cos(omega*t)+alpha*cos(omega*t)**2)",
+      "vars": [
+        {
+          "name": "x1",
+          "min": 1.0,
+          "max": 3.0
+        },
+        {
+          "name": "omega",
+          "min": 1.0,
+          "max": 3.0
+        },
+        {
+          "name": "t",
+          "min": 1.0,
+          "max": 3.0
+        },
+        {
+          "name": "alpha",
+          "min": 1.0,
+          "max": 3.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_6_2",
+      "sha16": "d13c5312e068a253",
+      "target": "f",
+      "formula": "exp(-(theta/sigma)**2/2)/(sqrt(2*pi)*sigma)",
+      "vars": [
+        {
+          "name": "sigma",
+          "min": 1.0,
+          "max": 3.0
+        },
+        {
+          "name": "theta",
+          "min": 1.0,
+          "max": 3.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_6_2a",
+      "sha16": "ca4780b9c63b514e",
+      "target": "f",
+      "formula": "exp(-theta**2/2)/sqrt(2*pi)",
+      "vars": [
+        {
+          "name": "theta",
+          "min": 1.0,
+          "max": 3.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_6_2b",
+      "sha16": "2c07135713d4f867",
+      "target": "f",
+      "formula": "exp(-((theta-theta1)/sigma)**2/2)/(sqrt(2*pi)*sigma)",
+      "vars": [
+        {
+          "name": "sigma",
+          "min": 1.0,
+          "max": 3.0
+        },
+        {
+          "name": "theta",
+          "min": 1.0,
+          "max": 3.0
+        },
+        {
+          "name": "theta1",
+          "min": 1.0,
+          "max": 3.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_8_14",
+      "sha16": "786ddd4fc49012bb",
+      "target": "d",
+      "formula": "sqrt((x2-x1)**2+(y2-y1)**2)",
+      "vars": [
+        {
+          "name": "x1",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "x2",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "y1",
+          "min": 1.0,
+          "max": 5.0
+        },
+        {
+          "name": "y2",
+          "min": 1.0,
+          "max": 5.0
+        }
+      ]
+    },
+    {
+      "id": "feynman_I_9_18",
+      "sha16": "f1fffcd37432d9aa",
+      "target": "F",
+      "formula": "G*m1*m2/((x2-x1)**2+(y2-y1)**2+(z2-z1)**2)",
+      "vars": [
+        {
+          "name": "m1",
+          "min": 1.0,
+          "max": 2.0
+        },
+        {
+          "name": "m2",
+          "min": 1.0,
+          "max": 2.0
+        },
+        {
+          "name": "G",
+          "min": 1.0,
+          "max": 2.0
+        },
+        {
+          "name": "x1",
+          "min": 3.0,
+          "max": 4.0
+        },
+        {
+          "name": "x2",
+          "min": 1.0,
+          "max": 2.0
+        },
+        {
+          "name": "y1",
+          "min": 3.0,
+          "max": 4.0
+        },
+        {
+          "name": "y2",
+          "min": 1.0,
+          "max": 2.0
+        },
+        {
+          "name": "z1",
+          "min": 3.0,
+          "max": 4.0
+        },
+        {
+          "name": "z2",
+          "min": 1.0,
+          "max": 2.0
+        }
+      ]
+    }
+  ],
+  "strogatzIds": [
+    {
+      "id": "strogatz_bacres1",
+      "sha16": "30e5f32869e87b59"
+    },
+    {
+      "id": "strogatz_bacres2",
+      "sha16": "58444393f3c678dc"
+    },
+    {
+      "id": "strogatz_barmag1",
+      "sha16": "398e104b85a5a645"
+    },
+    {
+      "id": "strogatz_barmag2",
+      "sha16": "93eae56eb599bf9f"
+    },
+    {
+      "id": "strogatz_glider1",
+      "sha16": "a03f17242531302e"
+    },
+    {
+      "id": "strogatz_glider2",
+      "sha16": "1c9ea2ea6b21cfc4"
+    },
+    {
+      "id": "strogatz_lv1",
+      "sha16": "eec613bda8f57b30"
+    },
+    {
+      "id": "strogatz_lv2",
+      "sha16": "afe4b56e38b3c872"
+    },
+    {
+      "id": "strogatz_predprey1",
+      "sha16": "2a5492a50d359f3b"
+    },
+    {
+      "id": "strogatz_predprey2",
+      "sha16": "3dde8a590443a32b"
+    },
+    {
+      "id": "strogatz_shearflow1",
+      "sha16": "cc17e34c8f1c7f51"
+    },
+    {
+      "id": "strogatz_shearflow2",
+      "sha16": "dc5695fb3b93adc9"
+    },
+    {
+      "id": "strogatz_vdp1",
+      "sha16": "9a4a90a1f3f1915f"
+    },
+    {
+      "id": "strogatz_vdp2",
+      "sha16": "5af2c2b676a59c6a"
+    }
+  ]
+}
